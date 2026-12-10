@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Маленький информативный и милый сайт о свинках">
+  <title>Поросята и маленькие чудеса</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="На главную">
+      <span class="brand-mark" aria-hidden="true">🐷</span>
+      <span>Хрюки</span>
+    </a>
+    <nav aria-label="Основная навигация">
+      <a href="#facts">Факты</a>
+      <a href="#quiz">Викторина</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Большие личности в розовых шкурках</p>
+        <h1 id="hero-title">Свиньи умнее, чем кажутся</h1>
+        <p class="hero-lead">Познакомимся с этими любознательными животными: от отличного обоняния до настоящей дружбы с человеком.</p>
+        <a class="primary-button" href="#facts">Узнать факты <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <figure class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=1200&q=85" alt="Свинья на зелёном поле">
+        <figcaption>У каждой свиньи свой характер</figcaption>
+      </figure>
+    </section>
+
+    <section class="facts-section" id="facts" aria-labelledby="facts-title">
+      <div class="section-heading">
+        <p class="eyebrow">Чему они нас учат</p>
+        <h2 id="facts-title">Три факта о свинках</h2>
+      </div>
+
+      <div class="facts-grid">
+        <article class="fact-card">
+          <div class="fact-number">01</div>
+          <div class="fact-icon" aria-hidden="true">👃</div>
+          <h3>Обоняние-профи</h3>
+          <p>Благодаря тонкому обонянию свиньи находят еду под землей и помогают искать трюфели.</p>
+        </article>
+
+        <article class="fact-card">
+          <div class="fact-number">02</div>
+          <div class="fact-icon" aria-hidden="true">🧠</div>
+          <h3>Умные ученики</h3>
+          <p>Свиньи запоминают маршруты, узнают своё имя и легко учатся выполнять простые команды.</p>
+        </article>
+
+        <article class="fact-card">
+          <div class="fact-number">03</div>
+          <div class="fact-icon" aria-hidden="true">💚</div>
+          <h3>Общественные друзья</h3>
+          <p>Они общаются хрюканьем и стучанием зубами, узнают знакомых и любят проводить время вместе.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="quiz" aria-labelledby="quiz-title">
+      <div class="quiz-copy">
+        <p class="eyebrow">Проверим знания</p>
+        <h2 id="quiz-title">Насколько ты разбираешься в свинках?</h2>
+        <p>Ответь на один вопрос. Никаких сложных формул: только милые факты!</p>
+      </div>
+
+      <form class="quiz" id="pig-quiz">
+        <fieldset>
+          <legend>Что свиньи используют для поиска трюфелей?</legend>
+          <label><input type="radio" name="answer" value="wrong"> Острые когти</label>
+          <label><input type="radio" name="answer" value="right"> Отличное обоняние</label>
+          <label><input type="radio" name="answer" value="wrong"> Длинный хвост</label>
+        </fieldset>
+        <button class="primary-button" type="submit">Проверить ответ</button>
+        <p class="quiz-result" id="quiz-result" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Хрюкоскоп · Сайт по теме «Свиньи»</p>
+  </footer>
+</body>
+</html>
